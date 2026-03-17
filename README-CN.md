@@ -13,7 +13,7 @@
 
 <br />
 
-[![Version](https://img.shields.io/badge/v1.0.0-blueviolet?style=for-the-badge&logo=semver&logoColor=white)](https://github.com/bbx/openapi-skills/releases)
+[![Version](https://img.shields.io/badge/v1.0.0-blueviolet?style=for-the-badge&logo=semver&logoColor=white)](https://github.com/bbxcom/openapi-skills/releases)
 [![JavaScript](https://img.shields.io/badge/ESM-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)](https://nodejs.org/)
 [![BBX API](https://img.shields.io/badge/BBX_API-00d4aa?style=for-the-badge&logo=bitcoin&logoColor=white)](https://bbx.com/zh-Hans/open-api)
 [![License](https://img.shields.io/badge/MIT-License-f59e0b?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](./LICENSE)
@@ -141,7 +141,7 @@ BBX OpenAPI Skills 是一套 AI Skill 集合，封装 [BBX Open API](https://bbx
 
 ```bash
 # 通过 npx 安装
-npx skills add bbx/openapi-skills
+npx skills add bbxcom/openapi-skills
 
 # 选择要安装的 skill，或用 --yes 全部安装
 ```
