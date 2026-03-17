@@ -1,0 +1,32 @@
+{
+  "name": "openapi-skills",
+  "version": "1.0.0",
+  "description": "BBX OpenAPI skills for AI coding assistants — crypto market data and Hyperliquid whale analytics powered by BBX Open API",
+  "keywords": [
+    "claude-code",
+    "skills",
+    "crypto",
+    "bbx",
+    "hyperliquid",
+    "market-data",
+    "openapi"
+  ],
+  "author": {
+    "name": "BBX",
+    "url": "https://www.bbx.com"
+  },
+  "license": "MIT",
+  "homepage": "https://bbx.com/zh-Hans/open-api",
+  "files": [
+    "skills/",
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".claude-plugin/"
+  ],
+  "scripts": {
+    "postinstall": "echo '\\n  openapi-skills installed!\\n  Skills: market, hyperliquid\\n  Docs: https://bbx.com/zh-Hans/open-api\\n'"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
